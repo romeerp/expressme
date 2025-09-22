@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Production
+build/
+dist/
+*.egg-info/
+
+# Next.js
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Modal
+.modal/
+
+# Credentials and tokens
+credentials.json
+token.json
+token.pickle
+*.pickle
+*_token.json
+
+# Data files
+*.jsonl
+training_data.json
+extracted_emails.json
+outputs/
+data/
+
+# Model files
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Temporary files
+tmp/
+temp/
+*.tmp
